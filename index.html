@@ -71,6 +71,14 @@
   .btn{display:inline-block;background:var(--terracota);color:#fff;font-weight:800;font-size:17px;text-decoration:none;border-radius:999px;padding:15px 28px;text-align:center;border:0;cursor:pointer;font-family:var(--texto)}
   .btn:hover{background:var(--terracota-osc)}
   .enlace{font-weight:700;color:var(--tinta);text-underline-offset:4px}
+  .compra{display:flex;flex-wrap:wrap;align-items:center;margin:0 0 30px}
+  .compra .btn{margin:0 18px 10px 0}
+  .compra .cifra{margin:0 0 10px;line-height:1.35}
+  .compra .cifra b{display:block;font-family:var(--display);font-weight:800;font-size:26px;color:var(--tinta)}
+  .compra .cifra span{font-size:15px;color:var(--gris)}
+  .dudas{display:block;width:100%;font-size:15px;font-weight:700;color:var(--terracota);text-underline-offset:4px;margin:2px 0 0}
+  #precio .dudas{color:#fff}
+  .datos a{font-size:15px;font-weight:700;margin-left:6px;white-space:nowrap}
 
   section.s{padding:64px 0}
   h2{font-family:var(--display);font-weight:800;font-size:clamp(32px,8vw,50px);line-height:1.02;margin:0 0 16px;letter-spacing:-.01em}
@@ -82,6 +90,11 @@
   .temario li{display:grid;grid-template-columns:2.2rem 1fr;padding:12px 0;border-top:1px solid var(--arena)}
   .temario li span{font-family:var(--display);font-weight:800;color:var(--terracota);font-size:20px;line-height:1.3}
   .temario-grid{display:grid;grid-template-columns:1fr;column-gap:48px}
+  .logros{background:var(--crema);border-left:4px solid var(--terracota);padding:22px 22px 10px;margin:26px 0 10px;max-width:46rem}
+  .logros h3{margin:0 0 10px}
+  .logros ul{margin:0;padding:0 0 0 1.2em}
+  .logros li{margin:0 0 10px}
+  .logros li::marker{color:var(--terracota)}
 
   #profesor{background:var(--vino);color:var(--crema)}
   #profesor h2{color:#fff}
@@ -91,6 +104,11 @@
   .cita{margin:28px 0 0;padding:0 0 0 18px;border-left:3px solid #E7A17E}
   .cita p{font-family:var(--display);font-weight:500;font-size:clamp(22px,5.4vw,28px);line-height:1.25;color:#fff;margin:0 0 8px}
   .cita footer{font-size:14px;color:rgba(244,239,231,.75)}
+  .bio-lead{font-size:19px;line-height:1.5}
+  .mas{margin-top:22px;border-top:1px solid rgba(244,239,231,.3)}
+  .mas summary{color:#fff;padding:14px 36px 14px 0}
+  .mas summary::after{color:#E7A17E}
+  .mas p{color:rgba(244,239,231,.85)}
 
   .dos{display:grid;grid-template-columns:1fr;column-gap:56px}
   .lista{margin:0;padding:0 0 0 1.2em}
@@ -128,6 +146,9 @@
   summary::after{content:"+";position:absolute;right:4px;top:10px;font-size:26px;font-weight:500;color:var(--terracota)}
   details[open] summary::after{content:"\2212"}
   details p{color:var(--gris);padding-right:12px}
+  .husos{border-collapse:collapse;margin:4px 0 16px;font-size:16px}
+  .husos td{padding:7px 22px 7px 0;border-bottom:1px solid var(--arena);vertical-align:top}
+  .husos td:first-child{font-weight:700}
 
   .pie{background:var(--tinta);color:var(--crema);padding:48px 0 120px}
   .pie a.tel{display:inline-block;color:#fff;font-family:var(--display);font-weight:800;font-size:clamp(32px,9vw,44px);text-decoration:none;margin:4px 0 18px}
@@ -144,13 +165,17 @@
   @media (min-width: 900px){
     .wrap{padding:0 32px}
     .portada{padding:20px 0 80px}
-    .portada .wrap{grid-template-columns:1.05fr 1fr;grid-template-areas:"titulo foto" "texto foto";column-gap:40px;align-items:start}
+    .portada .wrap{grid-template-columns:1fr 1.08fr;grid-template-areas:"titulo foto" "texto foto";column-gap:48px;align-items:start}
     .titulo{grid-area:titulo}
-    .foto{grid-area:foto;align-self:center;margin:40px -32px 0 20px}
+    h1 .a{font-size:clamp(72px,8.4vw,116px)}
+    h1 .b{font-size:clamp(40px,4.4vw,60px)}
+    .con{font-size:30px}
+    .foto{grid-area:foto;align-self:start;margin:56px -32px 0 24px}
     .foto img{border-radius:220px 0 0 0}
     .foto::before{top:-34px;left:-40px;bottom:-40px}
     .cuerpo{grid-area:texto}
-    .lema{margin-top:32px}
+    .lema{margin-top:22px;font-size:28px}
+    .intro{margin-bottom:20px}
     section.s{padding:96px 0}
     .temario-grid{grid-template-columns:1fr 1fr 1fr}
     .profe{grid-template-columns:.85fr 1.15fr;column-gap:56px;align-items:start}
@@ -187,18 +212,19 @@
 
     <div class="cuerpo">
       <p class="lema">Comprende tu guitarra. Construye tus propios acordes.</p>
-      <p class="intro">Cuatro clases en vivo por Zoom para entender cómo se forman los acordes, cómo se cifran y cómo usarlos al acompañar un tema. El grupo es de 15 personas.</p>
-      <dl class="datos">
-        <div><dt>Nivel</dt><dd>1</dd></div>
-        <div><dt>Empieza</dt><dd>Martes 12 de enero</dd></div>
-        <div><dt>Horario</dt><dd>Martes de 7:30 a 9:30 p. m., hora de Perú</dd></div>
-        <div><dt>Clases</dt><dd>4 sesiones en vivo por Zoom</dd></div>
-        <div><dt>Preventa</dt><dd>S/ 320 en Perú o USD 95 desde el extranjero, hasta el 23 de diciembre</dd></div>
-      </dl>
-      <div class="acciones">
+      <p class="intro">Cuatro clases en vivo por Zoom, 8 horas en total, para entender cómo se forman los acordes, cómo se cifran y cómo usarlos al acompañar un tema. El grupo es de 15 personas.</p>
+      <div class="compra">
         <a class="btn" href="#inscripcion">Inscribirme</a>
-        <a class="enlace" href="#temario">Ver el temario</a>
+        <p class="cifra"><b>S/ 320 o USD 95</b><span>Precio de preventa hasta el 23 de diciembre</span></p>
+        <a class="dudas wa" href="https://wa.me/51983545543" target="_blank" rel="noopener">¿Dudas? Escríbenos por WhatsApp</a>
       </div>
+      <dl class="datos">
+        <div><dt>Empieza</dt><dd>Martes 12 de enero</dd></div>
+        <div><dt>Horario</dt><dd>Martes de 7:30 a 9:30 p. m., hora de Perú <a href="#horarios" data-abrir="horarios">ver en tu país</a></dd></div>
+        <div><dt>Clases</dt><dd>4 sesiones de 2 horas en vivo por Zoom</dd></div>
+        <div><dt>Nivel</dt><dd>1</dd></div>
+      </dl>
+      <a class="enlace" href="#temario">Ver el temario</a>
     </div>
   </div>
 </section>
@@ -207,6 +233,15 @@
   <div class="wrap">
     <h2>Qué vas a aprender</h2>
     <p class="texto">Vas a ver cómo se forman los acordes en la guitarra, cómo se cifran y cómo se tocan sobre distintas progresiones, siempre con la guitarra en la mano y a través de acompañamientos.</p>
+    <div class="logros">
+      <h3>Al terminar las cuatro clases vas a poder</h3>
+      <ul>
+        <li>Armar triadas y acordes de séptima a partir de sus intervalos, en vez de memorizar posiciones.</li>
+        <li>Leer un cifrado y tocarlo en distintas posiciones y cuerdas de la guitarra.</li>
+        <li>Tocar la progresión de la escala mayor con el bajo en la sexta, quinta y cuarta cuerda.</li>
+        <li>Acompañar un tema, en lo rítmico y en lo armónico, y sumarle tensiones a los acordes.</li>
+      </ul>
+    </div>
     <div class="temario-grid">
       <div>
         <h3>Para empezar</h3>
@@ -241,13 +276,17 @@
     <img src="assets/andres-prado-retrato.jpg" width="800" height="1000" alt="Retrato de Andrés Prado con su guitarra" loading="lazy">
     <div>
       <h2>Andrés Prado</h2>
-      <p>Guitarrista, compositor y educador peruano. Estudió en el Conservatorio Nacional de Música de Lima, en la Escuela de Música Popular de Avellaneda, en Buenos Aires, y en el Trinity College of Music de Londres, donde hizo estudios de posgrado.</p>
-      <p>Ha enseñado en el Trinity College of Music, la Brunel University y el Blackheath Conservatoire, en Londres, y en el McNally Smith College of Music de Minnesota. Fue cofundador de la Escuela de Música de la PUCP, donde creó y dirigió el área de Guitarra Popular.</p>
-      <p>En 2002 el Trinity College le dio la Medalla de Oro al mejor ejecutante del año, el premio al mejor guitarrista del año y el Founders Prize. Ha tocado en festivales de Europa, Estados Unidos, Latinoamérica y Asia, y en 2024 presentó <i>Aires peruanos</i> con la Orquesta Sinfónica Nacional en el Gran Teatro Nacional. Su disco más reciente con su trío es <i>Barranquino</i>.</p>
+      <p class="bio-lead">Guitarrista, compositor y educador peruano. Enseñó en el Trinity College of Music de Londres, donde también estudió, y fue cofundador de la Escuela de Música de la PUCP, donde creó y dirigió el área de Guitarra Popular.</p>
       <blockquote class="cita">
         <p>«Un guitarrista que te puede guiar delicadamente en un nuevo viaje cada vez».</p>
         <footer>Sebastian Scotney, London Jazz News</footer>
       </blockquote>
+      <details class="mas">
+        <summary>Ver su trayectoria</summary>
+        <p>Estudió en el Conservatorio Nacional de Música de Lima, en la Escuela de Música Popular de Avellaneda, en Buenos Aires, y en el Trinity College of Music de Londres, donde hizo estudios de posgrado.</p>
+        <p>Además del Trinity College, ha enseñado en la Brunel University y el Blackheath Conservatoire, en Londres, y en el McNally Smith College of Music de Minnesota.</p>
+        <p>En 2002 el Trinity College le dio la Medalla de Oro al mejor ejecutante del año, el premio al mejor guitarrista del año y el Founders Prize. Ha tocado en festivales de Europa, Estados Unidos, Latinoamérica y Asia, y en 2024 presentó <i>Aires peruanos</i> con la Orquesta Sinfónica Nacional en el Gran Teatro Nacional. Su disco más reciente con su trío es <i>Barranquino</i>.</p>
+      </details>
     </div>
   </div>
 </section>
@@ -279,6 +318,7 @@
     </div>
     <p class="texto" id="cuenta">Es el precio de preventa y vale hasta el 23 de diciembre. Hay 15 cupos.</p>
     <div class="acciones"><a class="btn btn-claro" href="#inscripcion">Inscribirme</a></div>
+    <a class="dudas wa" href="https://wa.me/51983545543" target="_blank" rel="noopener">¿Dudas? Escríbenos por WhatsApp</a>
   </div>
 </section>
 
@@ -319,9 +359,15 @@
 <section class="s" id="preguntas">
   <div class="wrap">
     <h2>Preguntas</h2>
-    <details>
+    <details id="horarios">
       <summary>Vivo fuera del Perú. ¿A qué hora son las clases?</summary>
-      <p>Los martes de 7:30 a 9:30 p. m., hora de Lima. Revisa la diferencia con tu ciudad antes de inscribirte.</p>
+      <p>Los martes de 7:30 a 9:30 p. m., hora de Lima. En enero, en otras ciudades es:</p>
+      <table class="husos">
+        <tr><td>Ciudad de México</td><td>6:30 a 8:30 p. m.</td></tr>
+        <tr><td>Bogotá y Nueva York</td><td>7:30 a 9:30 p. m.</td></tr>
+        <tr><td>Santiago y Buenos Aires</td><td>9:30 a 11:30 p. m.</td></tr>
+        <tr><td>Madrid</td><td>1:30 a 3:30 a. m. del miércoles</td></tr>
+      </table>
     </details>
     <details>
       <summary>¿Puedo llevarlo con guitarra acústica?</summary>
@@ -368,6 +414,11 @@
       if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(t).then(listo, function () {}); }
       else { var x = document.createElement("textarea"); x.value = t; document.body.appendChild(x); x.select(); try { document.execCommand("copy"); listo(); } catch (err) {} document.body.removeChild(x); }
     });
+  }
+
+  var ab = document.querySelectorAll("[data-abrir]");
+  for (var k = 0; k < ab.length; k++) {
+    ab[k].addEventListener("click", function (e) { var d = document.getElementById(e.currentTarget.getAttribute("data-abrir")); if (d) { d.open = true; } });
   }
 
   // La preventa termina al cierre del 23 de diciembre, hora de Lima.
