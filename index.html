@@ -215,7 +215,7 @@
       <p class="intro">Cuatro clases en vivo por Zoom, 8 horas en total, para entender cómo se forman los acordes, cómo se cifran y cómo usarlos al acompañar un tema. El grupo es de 15 personas.</p>
       <div class="compra">
         <a class="btn" href="#inscripcion">Inscribirme</a>
-        <p class="cifra"><b>S/ 320 o USD 95</b><span>Precio de preventa hasta el 23 de diciembre</span></p>
+        <p class="cifra" id="cifra-portada"><b>S/ 320 o USD 95</b><span>Precio de preventa hasta el 23 de diciembre</span></p>
         <a class="dudas wa" href="https://wa.me/51983545543" target="_blank" rel="noopener">¿Dudas? Escríbenos por WhatsApp</a>
       </div>
       <dl class="datos">
@@ -313,10 +313,10 @@
   <div class="wrap">
     <h2>Precio</h2>
     <div class="tarifas">
-      <div class="tarifa"><span class="d">Desde Perú<small>Pagas por Yape o Plin</small></span><strong>S/ 320</strong></div>
+      <div class="tarifa"><span class="d">Desde Perú<small>Depósito en cuenta Interbank, en soles</small></span><strong id="precio-pe">S/ 320</strong></div>
       <div class="tarifa"><span class="d">Desde el extranjero<small>Coordinamos el pago por WhatsApp</small></span><strong>USD 95</strong></div>
     </div>
-    <p class="texto" id="cuenta">Es el precio de preventa y vale hasta el 23 de diciembre. Hay 15 cupos.</p>
+    <p class="texto" id="cuenta">Es el precio de preventa y vale hasta el 23 de diciembre. Desde el 24, el precio en Perú es S/ 410. Hay 15 cupos.</p>
     <div class="acciones"><a class="btn btn-claro" href="#inscripcion">Inscribirme</a></div>
     <a class="dudas wa" href="https://wa.me/51983545543" target="_blank" rel="noopener">¿Dudas? Escríbenos por WhatsApp</a>
   </div>
@@ -328,24 +328,19 @@
       <h2>Cómo inscribirte</h2>
       <ol class="pasos">
         <li>
-          <h3>Haz el pago</h3>
-          <div class="pago">
-            Desde Perú, S/ 320 por Yape o Plin al
-            <span class="num">983 545 543</span>
-            a nombre de Gabriel Ramos.<br>
-            <button class="copiar" type="button" data-copiar="983545543">Copiar número</button>
-          </div>
-          <div class="pago">Desde el extranjero, USD 95. <a class="wa" href="https://wa.me/51983545543" target="_blank" rel="noopener">Escríbenos por WhatsApp</a> y te decimos cómo pagar.</div>
-        </li>
-        <li>
           <h3>Llena el formulario</h3>
-          <p>Con tus datos y la captura de tu pago.</p>
+          <p>Con eso separas tu cupo. Todavía no pagas nada.</p>
         </li>
         <li>
-          <h3>Espera la confirmación</h3>
-          <p>Revisamos el pago y te confirmamos la inscripción por WhatsApp o por correo.</p>
+          <h3>Haz el depósito</h3>
+          <p>Te escribimos por WhatsApp con los datos de la cuenta Interbank en soles, a nombre de Andrés Prado. Si vives fuera del Perú, por ahí mismo te decimos cómo pagar en dólares.</p>
+        </li>
+        <li>
+          <h3>Envía la constancia</h3>
+          <p>Mándanos la foto del depósito por ese mismo WhatsApp y te confirmamos la inscripción. El enlace de Zoom te llega al correo.</p>
         </li>
       </ol>
+      <p class="pago">¿Prefieres hablar antes? <a class="wa" href="https://wa.me/51983545543" target="_blank" rel="noopener">Escríbenos por WhatsApp</a> al 983 545 543.</p>
     </div>
     <div>
       <div class="form">
@@ -370,12 +365,16 @@
       </table>
     </details>
     <details>
+      <summary>¿Cuándo pago?</summary>
+      <p>Después de llenar el formulario. Te escribimos por WhatsApp con los datos de la cuenta Interbank para el depósito, y cuando nos mandas la constancia te confirmamos la inscripción.</p>
+    </details>
+    <details>
       <summary>¿Puedo llevarlo con guitarra acústica?</summary>
       <p>Sí. Sirve una guitarra eléctrica o acústica, siempre que esté en buen estado.</p>
     </details>
     <details>
       <summary>¿Qué pasa después del 23 de diciembre?</summary>
-      <p>Ahí termina la preventa. Si quieres inscribirte después, escríbenos por WhatsApp y te damos la tarifa.</p>
+      <p>Ahí termina la preventa. Desde el 24 de diciembre, el precio en Perú es S/ 410. Si vives fuera del Perú, escríbenos por WhatsApp y te damos la tarifa.</p>
     </details>
     <details>
       <summary>No sé si mi nivel es suficiente.</summary>
@@ -426,11 +425,13 @@
     var fin = new Date("2026-12-24T00:00:00-05:00").getTime();
     var dias = Math.ceil((fin - Date.now()) / 86400000);
     var c = document.getElementById("cuenta");
-    if (dias > 1) { c.textContent = "Es el precio de preventa y vale hasta el 23 de diciembre. Quedan " + dias + " días y hay 15 cupos."; }
-    else if (dias === 1) { c.textContent = "Es el precio de preventa y hoy es el último día. Hay 15 cupos."; }
+    if (dias > 1) { c.textContent = "Es el precio de preventa y vale hasta el 23 de diciembre. Quedan " + dias + " días. Desde el 24, el precio en Perú es S/ 410. Hay 15 cupos."; }
+    else if (dias === 1) { c.textContent = "Es el precio de preventa y hoy es el último día. Desde mañana, el precio en Perú es S/ 410. Hay 15 cupos."; }
     else {
-      c.textContent = "La preventa terminó el 23 de diciembre. Escríbenos por WhatsApp y te damos la tarifa.";
-      document.getElementById("barra-texto").innerHTML = "<b>Empieza el 12 de enero</b>15 cupos";
+      c.textContent = "La preventa terminó el 23 de diciembre. Si vives fuera del Perú, escríbenos por WhatsApp y te damos la tarifa.";
+      document.getElementById("precio-pe").textContent = "S/ 410";
+      document.getElementById("cifra-portada").innerHTML = "<b>S/ 410</b><span>Desde Perú. Si vives fuera, escríbenos.</span>";
+      document.getElementById("barra-texto").innerHTML = "<b>S/ 410</b>Empieza el 12 de enero";
     }
   })();
 
