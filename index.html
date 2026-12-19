@@ -2,619 +2,394 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Taller virtual Armonía para guitarristas con Andrés Prado · Rueda Cultural</title>
-<meta name="description" content="Aprende a construir y entender los acordes en tu guitarra con Andrés Prado. Taller virtual Nivel 1: 4 sesiones en vivo vía Zoom desde el martes 12 de enero, 7:30 p. m. (hora Perú). Preventa hasta el 23 de diciembre. Solo 15 cupos.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Taller virtual Armonía para guitarristas con Andrés Prado | Rueda Cultural</title>
+<meta name="description" content="Cuatro clases en vivo por Zoom con Andrés Prado para entender cómo se forman los acordes, cómo se cifran y cómo usarlos al acompañar. Empieza el martes 12 de enero. Preventa hasta el 23 de diciembre. 15 cupos.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Taller virtual · Armonía para guitarristas con Andrés Prado">
-<meta property="og:description" content="Comprende tu guitarra. Construye tus propios acordes. Nivel 1 · Inicio 12 de enero · 4 sesiones en vivo vía Zoom · Solo 15 cupos.">
+<meta property="og:title" content="Armonía para guitarristas, con Andrés Prado">
+<meta property="og:description" content="Comprende tu guitarra. Construye tus propios acordes. Taller virtual, Nivel 1, desde el 12 de enero. 15 cupos.">
 <meta property="og:image" content="https://ruedacultural.github.io/taller-armonia/assets/og.jpg">
 <meta property="og:url" content="https://ruedacultural.github.io/taller-armonia/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#AB522C">
+<meta name="theme-color" content="#F4EFE7">
 <link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;600;700;800&family=Manrope:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700;800&family=Manrope:ital,wght@0,400;0,500;0,700;0,800;1,500;1,700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --terracota:#AB522C; --terracota-osc:#8E4122; --vino:#661315; --vino-osc:#1D0809;
-    --crema:#F4EFE7; --crema-2:#EBE2D4; --tinta:#141110; --gris:#5E5650; --durazno:#E3A684;
-    --display:"League Spartan","Montserrat",system-ui,sans-serif;
-    --texto:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
-    --ancho:1160px;
+    --crema:#F4EFE7;
+    --arena:#E9DFD0;
+    --terracota:#AB522C;
+    --terracota-osc:#8C4121;
+    --vino:#661315;
+    --tinta:#1A1513;
+    --gris:#5B524C;
+    --display:"League Spartan", "Helvetica Neue", Arial, sans-serif;
+    --texto:"Manrope", -apple-system, "Segoe UI", Roboto, sans-serif;
   }
   *{box-sizing:border-box}
-  html{scroll-behavior:smooth;scroll-padding-top:20px}
+  @media (prefers-reduced-motion: no-preference){ html{scroll-behavior:smooth} }
+  html{-webkit-text-size-adjust:100%}
   body{margin:0;background:var(--crema);color:var(--tinta);font-family:var(--texto);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
-  img{max-width:100%;display:block}
-  a{color:inherit}
-  .wrap{max-width:var(--ancho);margin:0 auto;padding:0 24px}
+  img{display:block;max-width:100%;height:auto}
+  a{color:var(--terracota)}
+  :focus-visible{outline:3px solid var(--terracota);outline-offset:3px}
+  .wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+  .texto{max-width:36rem}
 
-  .aviso{background:var(--vino-osc);color:var(--crema);font-size:14.5px;text-align:center;padding:9px 16px}
-  .aviso b{color:#fff}
-  .aviso a{color:#fff;font-weight:800}
+  .top{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+  .marca{display:flex;align-items:center;text-decoration:none;color:var(--terracota)}
+  .marca img{width:56px;height:56px}
+  .marca span{margin-left:12px;padding-left:12px;border-left:2px solid var(--terracota);font-weight:800;font-size:11px;letter-spacing:.12em;text-transform:uppercase;line-height:1.45}
+  .temporada{font-family:var(--display);font-weight:500;letter-spacing:.28em;font-size:14px;text-transform:uppercase;padding-bottom:6px;border-bottom:2px solid var(--terracota);white-space:nowrap}
 
-  .top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0}
-  .marca{display:flex;align-items:center;gap:14px;text-decoration:none}
-  .marca img{width:64px;height:64px}
-  .marca span{border-left:2px solid var(--terracota);padding-left:14px;color:var(--terracota);font-weight:800;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;line-height:1.5}
-  .temporada{font-family:var(--display);font-weight:500;letter-spacing:.32em;font-size:15px;text-transform:uppercase;padding-bottom:10px;border-bottom:2px solid var(--terracota)}
+  .portada{padding:12px 0 56px;overflow:hidden}
+  .portada .wrap{display:grid;grid-template-columns:1fr}
+  .kicker{font-family:var(--display);font-weight:500;letter-spacing:.3em;text-transform:uppercase;font-size:16px;margin:8px 0 2px}
+  h1{margin:0;font-family:var(--display);line-height:.86}
+  h1 .a{display:block;color:var(--terracota);font-weight:800;font-size:clamp(64px,18vw,140px);letter-spacing:-.015em;margin-left:-.04em}
+  h1 .b{display:block;font-weight:700;font-size:clamp(38px,10.5vw,82px);text-transform:uppercase;margin-top:.1em}
+  .con{font-size:clamp(24px,6.6vw,38px);font-style:italic;font-weight:500;margin:.3em 0 0;line-height:1.15}
+  .con b{font-weight:700}
 
-  /* Portada */
-  .hero{position:relative;overflow:hidden}
-  .hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:20px;align-items:center;padding-top:16px;padding-bottom:64px}
-  .kicker{font-family:var(--display);font-weight:500;letter-spacing:.3em;text-transform:uppercase;font-size:clamp(15px,2.2vw,22px);margin:0 0 4px}
-  h1{margin:0;font-family:var(--display);line-height:.88;letter-spacing:-.01em}
-  h1 .armonia{display:block;color:var(--terracota);font-weight:800;font-size:clamp(66px,11vw,138px)}
-  h1 .para{display:block;font-weight:700;font-size:clamp(40px,6.4vw,82px);text-transform:uppercase;margin-top:.12em}
-  .con{font-size:clamp(24px,3.2vw,38px);font-style:italic;font-weight:500;margin:.35em 0 0;line-height:1.2}
-  .con b{font-weight:800}
-  .linea{width:96px;height:3px;background:var(--terracota);margin:24px 0 18px}
-  .lema{font-size:clamp(19px,2.2vw,24px);line-height:1.35;margin:0 0 10px;max-width:24ch;font-weight:600}
-  .promesa{color:var(--gris);margin:0 0 22px;max-width:46ch}
-  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
-  .chips li{background:#fff;border:1.5px solid var(--terracota);color:var(--terracota);font-weight:800;font-size:13.5px;letter-spacing:.02em;padding:6px 12px;border-radius:999px}
-  .chips li.lleno{background:var(--terracota);color:#fff}
-  .acciones{display:flex;flex-wrap:wrap;gap:12px}
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--texto);font-weight:800;font-size:16px;text-decoration:none;border-radius:999px;padding:15px 26px;border:2px solid var(--terracota);transition:transform .15s ease,background .15s ease,color .15s ease;cursor:pointer;line-height:1.2;text-align:center}
-  .btn:hover{transform:translateY(-1px)}
-  .btn-lleno{background:var(--terracota);color:#fff}
-  .btn-lleno:hover{background:var(--terracota-osc);border-color:var(--terracota-osc)}
-  .btn-borde{background:transparent;color:var(--terracota)}
-  .btn-borde:hover{background:var(--terracota);color:#fff}
-  .btn-crema{background:var(--crema);color:var(--terracota);border-color:var(--crema)}
-  .btn-crema:hover{background:#fff;border-color:#fff}
-  .btn-blanco-borde{background:transparent;color:#fff;border-color:#fff}
-  .btn-blanco-borde:hover{background:#fff;color:var(--vino-osc)}
-  .nota-cta{font-size:14px;color:var(--gris);margin:12px 0 0}
+  .foto{position:relative;margin:34px -20px 0 28px}
+  .foto::before{content:"";position:absolute;top:-22px;left:-26px;right:0;bottom:-26px;background:var(--terracota);border-radius:100% 0 0 0 / 100% 0 0 0}
+  .foto img{position:relative;width:100%;border-radius:120px 0 0 0}
+  .foto figcaption{position:absolute;right:10px;bottom:8px;font-size:11.5px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.7)}
 
-  .foto{position:relative;align-self:stretch;min-height:520px}
-  .foto::before{content:"";position:absolute;inset:-8% -40% -10% 4%;background:var(--terracota);border-radius:62% 0 0 38% / 58% 0 0 42%}
-  .foto .arco{position:absolute;inset:-14% -46% -16% -2%;border:2px solid var(--terracota);border-radius:62% 0 0 38% / 58% 0 0 42%;pointer-events:none}
-  .foto figure{position:absolute;margin:0;inset:6% -6% 8% 12%;border-radius:56% 0 0 0 / 46% 0 0 0;overflow:hidden;box-shadow:0 30px 60px -30px rgba(29,8,9,.6)}
-  .foto figure img{width:100%;height:100%;object-fit:cover;object-position:44% 30%}
-  .credito{position:absolute;right:12px;bottom:10px;font-size:12px;color:rgba(255,255,255,.85);letter-spacing:.04em;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+  .lema{font-family:var(--display);font-weight:700;font-size:clamp(25px,6.4vw,34px);line-height:1.12;margin:52px 0 14px;max-width:18em}
+  .intro{color:var(--gris);margin:0 0 26px}
 
-  /* Datos */
-  .datos{background:var(--crema-2)}
-  .datos .wrap{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;padding-top:44px;padding-bottom:44px}
-  .inicio{background:var(--terracota);color:#fff;text-align:center;font-family:var(--display);padding:18px 26px 12px;min-width:170px}
-  .inicio small{display:block;font-weight:700;font-size:24px;letter-spacing:.04em}
-  .inicio strong{display:block;font-weight:800;font-size:96px;line-height:.85;margin-top:6px}
-  .inicio span{display:block;font-weight:800;font-size:44px;line-height:1;letter-spacing:-.01em}
-  .lista{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:0;padding:0;list-style:none}
-  .lista li{display:flex;gap:14px;align-items:flex-start;font-size:18px;line-height:1.35}
-  .lista svg{width:42px;height:42px;flex:none;color:var(--terracota)}
-  .lista b{display:block;font-family:var(--display);font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--terracota);margin-bottom:2px}
+  .datos{margin:0 0 28px;padding:0;border-top:2px solid var(--terracota)}
+  .datos div{display:grid;grid-template-columns:7.5rem 1fr;column-gap:14px;padding:12px 0;border-bottom:1px solid var(--arena)}
+  .datos dt{font-weight:800;color:var(--terracota)}
+  .datos dd{margin:0}
 
-  /* Secciones */
-  section.bloque{padding:84px 0}
-  section.blanco{background:#fff}
-  .eyebrow{font-family:var(--display);font-weight:700;letter-spacing:.24em;text-transform:uppercase;font-size:13px;color:var(--terracota);margin:0 0 10px}
-  .titulo{font-family:var(--display);font-weight:800;color:var(--tinta);font-size:clamp(34px,4.6vw,52px);line-height:1.02;margin:0 0 14px;letter-spacing:-.01em}
-  .titulo em{font-style:normal;color:var(--terracota)}
-  .bajada{color:var(--gris);margin:0 0 40px;max-width:62ch;font-size:18px}
+  .acciones{display:flex;flex-wrap:wrap;align-items:center}
+  .acciones > *{margin:0 16px 12px 0}
+  .btn{display:inline-block;background:var(--terracota);color:#fff;font-weight:800;font-size:17px;text-decoration:none;border-radius:999px;padding:15px 28px;text-align:center;border:0;cursor:pointer;font-family:var(--texto)}
+  .btn:hover{background:var(--terracota-osc)}
+  .enlace{font-weight:700;color:var(--tinta);text-underline-offset:4px}
 
-  .logros{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:0;padding:0;list-style:none}
-  .logros li{background:#fff;padding:26px 22px;border-top:4px solid var(--terracota)}
-  .logros .ico{width:44px;height:44px;color:var(--terracota);margin-bottom:14px}
-  .logros h3{font-family:var(--display);font-weight:700;font-size:21px;line-height:1.15;margin:0 0 8px}
-  .logros p{margin:0;color:var(--gris);font-size:16px}
+  section.s{padding:64px 0}
+  h2{font-family:var(--display);font-weight:800;font-size:clamp(32px,8vw,50px);line-height:1.02;margin:0 0 16px;letter-spacing:-.01em}
+  h3{font-family:var(--display);font-weight:700;font-size:22px;line-height:1.15;margin:30px 0 8px}
+  p{margin:0 0 14px}
 
-  .dos{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-  .tarjeta{background:var(--crema);padding:30px 28px}
-  .tarjeta h3{font-family:var(--display);font-weight:800;font-size:25px;margin:0 0 14px;color:var(--terracota)}
-  .check{margin:0;padding:0;list-style:none}
-  .check li{position:relative;padding-left:32px;margin:0 0 12px}
-  .check li::before{content:"";position:absolute;left:0;top:5px;width:20px;height:20px;border-radius:50%;background:var(--terracota) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+  #temario{background:#fff}
+  .temario{margin:8px 0 0;padding:0;list-style:none}
+  .temario li{display:grid;grid-template-columns:2.2rem 1fr;padding:12px 0;border-top:1px solid var(--arena)}
+  .temario li span{font-family:var(--display);font-weight:800;color:var(--terracota);font-size:20px;line-height:1.3}
+  .temario-grid{display:grid;grid-template-columns:1fr;column-gap:48px}
 
-  .temario{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:tema}
-  .bloque-t{background:#fff;border:1px solid var(--crema-2);padding:28px 26px}
-  .bloque-t .et{display:inline-block;font-family:var(--display);font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#fff;background:var(--terracota);padding:5px 10px 3px;margin-bottom:14px}
-  .bloque-t h3{font-family:var(--display);font-weight:800;font-size:24px;line-height:1.1;margin:0 0 14px}
-  .bloque-t ol{margin:0;padding:0;list-style:none}
-  .bloque-t li{counter-increment:tema;display:grid;grid-template-columns:34px 1fr;gap:6px;padding:10px 0;border-top:1px solid var(--crema-2);font-size:16px;line-height:1.45}
-  .bloque-t li::before{content:counter(tema, decimal-leading-zero);font-family:var(--display);font-weight:800;color:var(--terracota);font-size:17px}
-  .metodo{margin-top:28px;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;background:var(--terracota);color:#fff;padding:26px 30px}
-  .metodo svg{width:52px;height:52px}
-  .metodo p{margin:0;font-size:18px;line-height:1.5}
+  #profesor{background:var(--vino);color:var(--crema)}
+  #profesor h2{color:#fff}
+  #profesor p{color:rgba(244,239,231,.9)}
+  .profe{display:grid;grid-template-columns:1fr;row-gap:30px}
+  .profe img{width:100%;border-radius:0 120px 0 0}
+  .cita{margin:28px 0 0;padding:0 0 0 18px;border-left:3px solid #E7A17E}
+  .cita p{font-family:var(--display);font-weight:500;font-size:clamp(22px,5.4vw,28px);line-height:1.25;color:#fff;margin:0 0 8px}
+  .cita footer{font-size:14px;color:rgba(244,239,231,.75)}
 
-  /* Profesor */
-  .profe{background:var(--vino-osc);color:var(--crema)}
-  .profe .wrap.grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
-  .profe .eyebrow{color:var(--durazno)}
-  .profe .titulo{color:#fff}
-  .profe-foto{position:relative}
-  .profe-foto img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:46% 28%;border-radius:0 46% 0 0 / 0 36% 0 0}
-  .profe p{color:rgba(244,239,231,.88)}
-  .hitos{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px 0 0;padding:0;list-style:none}
-  .hitos li{border:1px solid rgba(244,239,231,.18);padding:16px 18px;font-size:15px;line-height:1.45;color:rgba(244,239,231,.88)}
-  .hitos b{display:block;font-family:var(--display);font-weight:700;font-size:18px;color:#fff;margin-bottom:4px;line-height:1.2}
-  .citas{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}
-  .citas blockquote{margin:0;padding:24px 22px;background:rgba(255,255,255,.05);border-left:3px solid var(--terracota)}
-  .citas p{margin:0 0 12px;font-size:16.5px;font-style:italic;color:#fff}
-  .citas cite{font-style:normal;font-size:13px;letter-spacing:.02em;color:rgba(244,239,231,.7)}
-  .citas cite b{color:var(--durazno);display:block;font-size:14px}
+  .dos{display:grid;grid-template-columns:1fr;column-gap:56px}
+  .lista{margin:0;padding:0 0 0 1.2em}
+  .lista li{margin:0 0 8px;padding-left:4px}
+  .lista li::marker{color:var(--terracota)}
 
-  /* Precios */
-  .precios{background:var(--terracota);color:#fff}
-  .precios .wrap{padding-top:64px;padding-bottom:64px}
-  .precios .titulo{color:#fff;text-align:center}
-  .precios .eyebrow{color:#FBE3D6;text-align:center}
-  .cuenta{text-align:center;margin:0 0 30px;font-weight:600}
-  .cuenta b{font-family:var(--display);font-weight:800;font-size:22px}
-  .planes{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:820px;margin:0 auto}
-  .plan{background:var(--crema);color:var(--tinta);padding:30px 28px;text-align:center}
-  .plan .lugar{font-family:var(--display);font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:14px;color:var(--terracota);margin:0}
-  .plan .monto{font-weight:800;font-size:clamp(44px,6vw,60px);line-height:1;margin:10px 0 6px}
-  .plan .pre{font-size:14px;color:var(--gris);margin:0 0 18px}
-  .plan ul{list-style:none;margin:0 0 22px;padding:0;text-align:left;font-size:15.5px}
-  .plan ul li{padding:8px 0;border-top:1px solid var(--crema-2)}
-  .plan .btn{width:100%}
-  .cupos{text-align:center;margin:26px 0 0;font-family:var(--display);font-weight:700;letter-spacing:.08em;font-size:18px}
+  #precio{background:var(--terracota);color:#fff}
+  #precio h2{color:#fff}
+  .tarifas{margin:18px 0;max-width:36rem}
+  .tarifa{display:flex;justify-content:space-between;align-items:baseline;padding:16px 0;border-top:1px solid rgba(255,255,255,.35)}
+  .tarifa:last-child{border-bottom:1px solid rgba(255,255,255,.35)}
+  .tarifa .d{font-size:16px;line-height:1.35}
+  .tarifa .d small{display:block;font-size:14px;opacity:.85}
+  .tarifa strong{font-family:var(--display);font-weight:800;font-size:clamp(34px,9vw,48px);line-height:1;white-space:nowrap;margin-left:16px}
+  #cuenta{font-weight:700}
+  .btn-claro{background:var(--crema);color:var(--terracota)}
+  .btn-claro:hover{background:#fff}
 
-  .pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:paso;margin:0;padding:0;list-style:none}
-  .pasos li{background:#fff;border:1px solid var(--crema-2);padding:28px 26px 26px}
-  .pasos li::before{counter-increment:paso;content:counter(paso);font-family:var(--display);font-weight:800;color:#fff;background:var(--terracota);width:46px;height:46px;display:grid;place-items:center;font-size:26px;padding-top:4px;margin-bottom:16px}
-  .pasos h3{font-family:var(--display);font-weight:700;font-size:23px;margin:0 0 8px;line-height:1.15}
-  .pasos p{margin:0 0 10px}
-  .pago{background:var(--crema);border-left:4px solid var(--terracota);padding:12px 14px;margin:12px 0 0;font-size:16px}
-  .pago .num{font-weight:800;font-size:24px;color:var(--terracota);letter-spacing:.02em}
-  .copiar{margin-top:8px;font:inherit;font-weight:700;font-size:14px;background:none;border:1.5px solid var(--terracota);color:var(--terracota);border-radius:999px;padding:6px 14px;cursor:pointer}
-  .copiar:hover{background:var(--terracota);color:#fff}
+  .pasos{margin:0 0 30px;padding:0;list-style:none;counter-reset:p}
+  .pasos > li{position:relative;padding:0 0 22px 52px;counter-increment:p}
+  .pasos > li::before{content:counter(p);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--terracota);color:#fff;font-family:var(--display);font-weight:800;font-size:19px;line-height:38px;text-align:center}
+  .pasos h3{margin:4px 0 6px}
+  .pago{background:#fff;padding:16px 18px;margin:10px 0 0;border-radius:6px}
+  .pago .num{display:block;font-weight:800;font-size:26px;color:var(--terracota);letter-spacing:.02em;margin:2px 0}
+  .copiar{font:inherit;font-weight:700;font-size:15px;background:none;border:1.5px solid var(--terracota);color:var(--terracota);border-radius:999px;padding:6px 14px;margin-top:6px;cursor:pointer}
+  .form{background:#fff;border-radius:6px;overflow:hidden;margin-top:8px}
+  .form iframe{display:block;width:100%;height:1900px;border:0}
+  .nota{font-size:15px;color:var(--gris);margin-top:12px}
 
-  .form-caja{border:2px solid var(--terracota);background:var(--crema);padding:6px}
-  .form-caja iframe{display:block;width:100%;height:1650px;border:0;background:transparent}
-  .form-alt{margin:16px 0 0;font-size:15px;color:var(--gris)}
-  .form-alt a{color:var(--terracota);font-weight:700}
+  #preguntas{background:#fff}
+  details{border-top:1px solid var(--arena);max-width:44rem}
+  details:last-of-type{border-bottom:1px solid var(--arena)}
+  summary{cursor:pointer;padding:16px 36px 16px 0;font-weight:800;position:relative;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";position:absolute;right:4px;top:10px;font-size:26px;font-weight:500;color:var(--terracota)}
+  details[open] summary::after{content:"\2212"}
+  details p{color:var(--gris);padding-right:12px}
 
-  .faq{max-width:820px}
-  .faq details{background:#fff;border:1px solid var(--crema-2);margin:0 0 12px}
-  .faq summary{cursor:pointer;list-style:none;padding:18px 54px 18px 22px;font-weight:800;font-size:17.5px;position:relative}
-  .faq summary::-webkit-details-marker{display:none}
-  .faq summary::after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-52%);font-family:var(--display);font-size:30px;font-weight:600;color:var(--terracota);line-height:1}
-  .faq details[open] summary::after{content:"–"}
-  .faq details p{margin:0;padding:0 22px 20px;color:var(--gris)}
+  .pie{background:var(--tinta);color:var(--crema);padding:48px 0 120px}
+  .pie a.tel{display:inline-block;color:#fff;font-family:var(--display);font-weight:800;font-size:clamp(32px,9vw,44px);text-decoration:none;margin:4px 0 18px}
+  .pie .marca{color:var(--crema);margin-top:30px}
+  .pie .marca span{border-color:var(--crema)}
+  .pie small{display:block;margin-top:18px;color:rgba(244,239,231,.6)}
 
-  .cierre{background:var(--vino-osc);color:var(--crema)}
-  .cierre .wrap{display:grid;grid-template-columns:320px 1fr;gap:48px;align-items:center;padding-top:72px;padding-bottom:72px}
-  .cierre img{box-shadow:0 20px 50px -24px rgba(0,0,0,.6)}
-  .cierre .titulo{color:#fff}
-  .cierre .eyebrow{color:var(--durazno)}
-  .cierre p{color:rgba(244,239,231,.85);max-width:48ch}
-  .tel{display:inline-flex;align-items:center;gap:14px;font-weight:800;font-size:clamp(30px,4vw,44px);color:#fff;text-decoration:none;margin:6px 0 20px}
-  .tel svg{width:46px;height:46px;color:var(--durazno)}
+  .barra{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;align-items:center;justify-content:space-between;background:#fff;border-top:1px solid var(--arena);padding:10px 16px;padding-bottom:calc(10px + env(safe-area-inset-bottom));box-shadow:0 -8px 24px -14px rgba(26,21,19,.35);transition:transform .2s ease}
+  .barra p{margin:0;font-size:14px;line-height:1.3;color:var(--gris)}
+  .barra p b{display:block;font-size:17px;color:var(--tinta)}
+  .barra .btn{padding:12px 22px;font-size:16px;margin-left:12px}
+  .barra.fuera{transform:translateY(120%)}
 
-  footer{background:var(--vino-osc);color:rgba(244,239,231,.7);font-size:14px;border-top:1px solid rgba(244,239,231,.12)}
-  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center;padding-top:26px;padding-bottom:30px}
-  footer .marca img{width:44px;height:44px}
-  footer .marca span{color:var(--crema);border-color:var(--crema);font-size:10.5px}
-
-  .barra{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;align-items:center;justify-content:space-between;gap:12px;background:#fff;border-top:1px solid var(--crema-2);padding:10px 14px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -10px 30px -16px rgba(29,8,9,.35);transition:transform .2s ease}
-  .barra .p{font-size:13px;line-height:1.25;color:var(--gris)}
-  .barra .p b{display:block;font-size:17px;color:var(--tinta)}
-  .barra .btn{padding:12px 20px;font-size:15px}
-  .barra.oculta{transform:translateY(110%)}
-
-  @media (max-width: 980px){
-    .logros{grid-template-columns:1fr 1fr}
-    .temario{grid-template-columns:1fr}
-    .citas{grid-template-columns:1fr}
-  }
-  @media (max-width: 900px){
-    .hero .wrap{grid-template-columns:1fr;padding-bottom:44px}
-    .foto{order:-1;min-height:0;aspect-ratio:4/3.1;margin:0 -24px 8px 0}
-    .foto::before{inset:-6% -30% -6% 8%}
-    .foto .arco{inset:-12% -34% -12% 2%}
-    .foto figure{inset:4% 0 6% 14%}
-    .datos .wrap{grid-template-columns:1fr;gap:26px}
-    .inicio{display:flex;align-items:baseline;justify-content:center;gap:14px;min-width:0;padding:14px 20px 10px}
-    .inicio strong{font-size:64px;margin:0}
-    .inicio small{font-size:20px}
-    .inicio span{font-size:36px}
-    .lista{grid-template-columns:1fr;gap:16px}
-    .dos{grid-template-columns:1fr}
-    .profe .wrap.grid{grid-template-columns:1fr;gap:30px}
-    .profe-foto img{aspect-ratio:4/3.4}
-    .planes{grid-template-columns:1fr}
-    .pasos{grid-template-columns:1fr}
-    .cierre .wrap{grid-template-columns:1fr}
-    .cierre img{max-width:340px}
-    .form-caja iframe{height:1900px}
-    .barra{display:flex}
-    footer .wrap{padding-bottom:90px}
-    section.bloque{padding:60px 0}
-  }
-  @media (max-width: 520px){
-    body{font-size:16px}
-    .wrap{padding:0 18px}
-    .marca img{width:52px;height:52px}
-    .marca span{font-size:10px;padding-left:10px}
-    .temporada{font-size:12px;letter-spacing:.24em;padding-bottom:6px}
-    .foto{margin-right:-18px}
-    .acciones .btn{flex:1 1 100%}
-    .logros{grid-template-columns:1fr}
-    .hitos{grid-template-columns:1fr}
-    .metodo{grid-template-columns:1fr;padding:22px}
-    .bajada{font-size:16.5px}
+  @media (min-width: 900px){
+    .wrap{padding:0 32px}
+    .portada{padding:20px 0 80px}
+    .portada .wrap{grid-template-columns:1.05fr 1fr;grid-template-areas:"titulo foto" "texto foto";column-gap:40px;align-items:start}
+    .titulo{grid-area:titulo}
+    .foto{grid-area:foto;align-self:center;margin:40px -32px 0 20px}
+    .foto img{border-radius:220px 0 0 0}
+    .foto::before{top:-34px;left:-40px;bottom:-40px}
+    .cuerpo{grid-area:texto}
+    .lema{margin-top:32px}
+    section.s{padding:96px 0}
+    .temario-grid{grid-template-columns:1fr 1fr 1fr}
+    .profe{grid-template-columns:.85fr 1.15fr;column-gap:56px;align-items:start}
+    .dos{grid-template-columns:1fr 1fr}
+    .inscripcion{display:grid;grid-template-columns:.9fr 1.1fr;column-gap:56px;align-items:start}
+    .barra{display:none}
+    .pie{padding-bottom:56px}
   }
 </style>
 </head>
 <body>
 
-<div class="aviso" id="aviso"><b>Preventa hasta el 23 de diciembre</b> · Solo 15 cupos · <a href="#inscripcion">Inscríbete</a></div>
-
 <header class="wrap top">
   <a class="marca" href="#" aria-label="Rueda Cultural">
-    <img src="assets/logo-rueda-terracota.png" alt="Logo de Rueda Cultural">
+    <img src="assets/logo-rueda-terracota.png" alt="" width="56" height="56">
     <span>Formación y<br>desarrollo artístico</span>
   </a>
   <div class="temporada">Verano 2027</div>
 </header>
 
-<section class="hero">
+<main>
+<section class="portada">
   <div class="wrap">
-    <div>
+    <div class="titulo">
       <p class="kicker">Taller virtual</p>
-      <h1><span class="armonia">ARMONÍA</span><span class="para">para<br>guitarristas</span></h1>
+      <h1><span class="a">ARMONÍA</span><span class="b">para guitarristas</span></h1>
       <p class="con">Con <b>Andrés Prado</b></p>
-      <div class="linea"></div>
+    </div>
+
+    <figure class="foto">
+      <img src="assets/andres-prado.jpg" srcset="assets/andres-prado-760.jpg 760w, assets/andres-prado.jpg 1400w" sizes="(min-width: 900px) 50vw, 92vw" width="1400" height="955" alt="Andrés Prado toca la guitarra en un concierto">
+      <figcaption>Foto: ©jcmc_photo</figcaption>
+    </figure>
+
+    <div class="cuerpo">
       <p class="lema">Comprende tu guitarra. Construye tus propios acordes.</p>
-      <p class="promesa">Un taller práctico, en vivo y en grupo reducido, para entender cómo se forman los acordes, cómo se cifran y cómo usarlos al acompañar, con Andrés Prado, referente de la guitarra y el jazz en el Perú.</p>
-      <ul class="chips">
-        <li class="lleno">Nivel 1</li>
-        <li>4 sesiones en vivo</li>
-        <li>8 horas</li>
-        <li>Vía Zoom</li>
-        <li>Solo 15 cupos</li>
-      </ul>
+      <p class="intro">Cuatro clases en vivo por Zoom para entender cómo se forman los acordes, cómo se cifran y cómo usarlos al acompañar un tema. El grupo es de 15 personas.</p>
+      <dl class="datos">
+        <div><dt>Nivel</dt><dd>1</dd></div>
+        <div><dt>Empieza</dt><dd>Martes 12 de enero</dd></div>
+        <div><dt>Horario</dt><dd>Martes de 7:30 a 9:30 p. m., hora de Perú</dd></div>
+        <div><dt>Clases</dt><dd>4 sesiones en vivo por Zoom</dd></div>
+        <div><dt>Preventa</dt><dd>S/ 320 en Perú o USD 95 desde el extranjero, hasta el 23 de diciembre</dd></div>
+      </dl>
       <div class="acciones">
-        <a class="btn btn-lleno" href="#inscripcion">Reserva tu cupo</a>
-        <a class="btn btn-borde" href="#temario">Ver el temario</a>
-      </div>
-      <p class="nota-cta">Preventa: S/ 320 en Perú · USD 95 desde el extranjero · hasta el 23 de diciembre</p>
-    </div>
-    <div class="foto">
-      <div class="arco"></div>
-      <figure>
-        <img src="assets/andres-prado.jpg" srcset="assets/andres-prado-760.jpg 760w, assets/andres-prado.jpg 1400w" sizes="(max-width: 900px) 90vw, 50vw" alt="Andrés Prado tocando la guitarra en concierto">
-        <figcaption class="credito">Foto: ©jcmc_photo</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<section class="datos" aria-label="Fecha y horario">
-  <div class="wrap">
-    <div class="inicio"><small>INICIO</small><strong>12</strong><span>ENE</span></div>
-    <ul class="lista">
-      <li>
-        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="5" y="9" width="38" height="33" rx="4"/><path d="M5 18h38M15 5v8M33 5v8"/><g fill="currentColor" stroke="none"><rect x="11" y="23" width="5" height="4"/><rect x="19" y="23" width="5" height="4"/><rect x="27" y="23" width="5" height="4"/><rect x="35" y="23" width="3" height="4"/><rect x="11" y="31" width="5" height="4"/><rect x="19" y="31" width="5" height="4"/><rect x="27" y="31" width="5" height="4"/></g></svg>
-        <div><b>Día</b>Martes<br>desde el 12 de enero</div>
-      </li>
-      <li>
-        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="24" cy="24" r="19"/><path d="M24 12v12l8 6"/></svg>
-        <div><b>Horario</b>7:30 p. m. a 9:30 p. m.<br>(hora Perú)</div>
-      </li>
-      <li>
-        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="5" y="8" width="38" height="26" rx="2"/><path d="M24 34v6M15 41h18"/></svg>
-        <div><b>Modalidad</b>4 sesiones en vivo<br>vía Zoom</div>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<section class="bloque" id="logros">
-  <div class="wrap">
-    <p class="eyebrow">Lo que vas a lograr</p>
-    <h2 class="titulo">Deja de copiar posiciones.<br><em>Entiende lo que tocas.</em></h2>
-    <p class="bajada">Todo lo teórico se aplica de forma práctica y musical en tu instrumento. En el Nivel 1 vas a aprender a:</p>
-    <ul class="logros">
-      <li>
-        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M10 8v32M18 8v32M26 8v32M34 8v32M6 14h32M6 22h32M6 30h32"/><circle cx="22" cy="18" r="3" fill="currentColor"/><circle cx="30" cy="26" r="3" fill="currentColor"/><circle cx="14" cy="26" r="3" fill="currentColor"/></svg>
-        <h3>Construir tus propios acordes</h3>
-        <p>A partir de los intervalos y su estructura, en lugar de memorizar formas.</p>
-      </li>
-      <li>
-        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M8 12h32M8 24h22M8 36h28"/><path d="M34 20h8l-5 10" /></svg>
-        <h3>Leer cifrados con soltura</h3>
-        <p>Entender qué significa cada símbolo, de una triada a un acorde de séptima, y tocarlo.</p>
-      </li>
-      <li>
-        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 34l10-10 8 6 10-14 8 6"/><path d="M38 12h4v4"/></svg>
-        <h3>Moverte por el diapasón</h3>
-        <p>Tocar triadas y acordes de séptima en diversas posiciones y cuerdas.</p>
-      </li>
-      <li>
-        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M18 34V10l20-4v24"/><circle cx="13" cy="34" r="5"/><circle cx="33" cy="30" r="5"/></svg>
-        <h3>Acompañar con más recursos</h3>
-        <p>Usar progresiones y tensiones en un acompañamiento rítmico y armónico más rico.</p>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<section class="bloque blanco" id="para-quien">
-  <div class="wrap">
-    <p class="eyebrow">¿Es para ti?</p>
-    <h2 class="titulo">Para quién es este taller</h2>
-    <p class="bajada">Dirigido a guitarristas que buscan profundizar en armonía para enriquecer su interpretación musical.</p>
-    <div class="dos">
-      <div class="tarjeta">
-        <h3>Es para ti si…</h3>
-        <ul class="check">
-          <li>Tocas guitarra, eléctrica o acústica, y quieres entender lo que tocas.</li>
-          <li>Conoces varias posiciones de acordes, pero no sabes por qué funcionan.</li>
-          <li>Quieres leer cifrados con soltura y armar tus propias versiones.</li>
-          <li>Buscas acompañar temas con más color y variedad.</li>
-        </ul>
-      </div>
-      <div class="tarjeta">
-        <h3>Qué necesitas el día de clase</h3>
-        <ul class="check">
-          <li>Una guitarra eléctrica o acústica en buenas condiciones.</li>
-          <li>Un buen micrófono: el de tu computadora, tu celular o una interfaz de audio.</li>
-          <li>Zoom instalado y funcionando.</li>
-          <li>Una conexión estable a internet.</li>
-        </ul>
+        <a class="btn" href="#inscripcion">Inscribirme</a>
+        <a class="enlace" href="#temario">Ver el temario</a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="bloque" id="temario">
+<section class="s" id="temario">
   <div class="wrap">
-    <p class="eyebrow">Temario · Nivel 1</p>
-    <h2 class="titulo">Lo que vas a ver en el taller</h2>
-    <p class="bajada">Vas a experimentar y comprender cómo se forman los acordes en la guitarra, su estructura, cómo se cifran y cómo se interpretan sobre diversas progresiones armónicas, a través de acompañamientos.</p>
-    <div class="temario">
-      <div class="bloque-t">
-        <span class="et">Bloque 1</span>
-        <h3>Las bases</h3>
-        <ol>
-          <li>Los intervalos y su uso para construir y comprender los acordes.</li>
-          <li>El cifrado.</li>
+    <h2>Qué vas a aprender</h2>
+    <p class="texto">Vas a ver cómo se forman los acordes en la guitarra, cómo se cifran y cómo se tocan sobre distintas progresiones, siempre con la guitarra en la mano y a través de acompañamientos.</p>
+    <div class="temario-grid">
+      <div>
+        <h3>Para empezar</h3>
+        <ol class="temario">
+          <li><span>1</span>Los intervalos y cómo usarlos para construir y entender los acordes.</li>
+          <li><span>2</span>El cifrado.</li>
         </ol>
       </div>
-      <div class="bloque-t">
-        <span class="et">Bloque 2</span>
+      <div>
         <h3>Los acordes</h3>
-        <ol>
-          <li>Acordes de triada: mayor, menor, aumentada y disminuida. Estructuras interválicas y posiciones, fundamentales y cerradas.</li>
-          <li>Acordes cuatriadas (de séptima): maj7, m7, 7, semidisminuido (ø), 7sus4 y disminuido 7. Estructuras y ejecución en diversas posiciones y cuerdas.</li>
-          <li>Progresión diatónica de la escala mayor, en posición fundamental y con bajos en 6.ª, 5.ª y 4.ª cuerda.</li>
+        <ol class="temario">
+          <li><span>3</span>Triadas mayores, menores, aumentadas y disminuidas: su estructura y sus posiciones, fundamentales y cerradas.</li>
+          <li><span>4</span>Acordes de séptima (maj7, m7, 7, semidisminuido, 7sus4 y disminuido): su estructura y cómo tocarlos en distintas posiciones y cuerdas.</li>
+          <li><span>5</span>La progresión diatónica de la escala mayor, en posición fundamental y con el bajo en la sexta, quinta y cuarta cuerda.</li>
         </ol>
       </div>
-      <div class="bloque-t">
-        <span class="et">Bloque 3</span>
-        <h3>La música</h3>
-        <ol>
-          <li>Las progresiones armónicas.</li>
-          <li>Lectura de cifrados de acordes sobre diversas estructuras armónicas.</li>
-          <li>Las tensiones de los acordes.</li>
-          <li>Acompañamiento rítmico y armónico de temas.</li>
+      <div>
+        <h3>Con la música</h3>
+        <ol class="temario">
+          <li><span>6</span>Las progresiones armónicas.</li>
+          <li><span>7</span>Lectura de cifrados sobre distintas estructuras armónicas.</li>
+          <li><span>8</span>Las tensiones de los acordes.</li>
+          <li><span>9</span>Acompañamiento rítmico y armónico de temas.</li>
         </ol>
       </div>
     </div>
-    <div class="metodo">
-      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="9" width="40" height="26" rx="3"/><path d="M18 41h12M24 35v6"/><path d="M20 17l9 5-9 5z" fill="currentColor"/></svg>
-      <p><b>Teoría que se toca.</b> Cada concepto se lleva de inmediato a la guitarra, en clases en vivo por Zoom y en un grupo de máximo 15 personas.</p>
-    </div>
-    <div class="acciones" style="margin-top:30px"><a class="btn btn-lleno" href="#inscripcion">Quiero mi cupo</a></div>
   </div>
 </section>
 
-<section class="bloque profe" id="profesor">
-  <div class="wrap grid">
-    <div class="profe-foto">
-      <img src="assets/andres-prado-retrato.jpg" alt="Andrés Prado con su guitarra" loading="lazy">
-      <span class="credito">Foto: ©jcmc_photo</span>
+<section class="s" id="profesor">
+  <div class="wrap profe">
+    <img src="assets/andres-prado-retrato.jpg" width="800" height="1000" alt="Retrato de Andrés Prado con su guitarra" loading="lazy">
+    <div>
+      <h2>Andrés Prado</h2>
+      <p>Guitarrista, compositor y educador peruano. Estudió en el Conservatorio Nacional de Música de Lima, en la Escuela de Música Popular de Avellaneda, en Buenos Aires, y en el Trinity College of Music de Londres, donde hizo estudios de posgrado.</p>
+      <p>Ha enseñado en el Trinity College of Music, la Brunel University y el Blackheath Conservatoire, en Londres, y en el McNally Smith College of Music de Minnesota. Fue cofundador de la Escuela de Música de la PUCP, donde creó y dirigió el área de Guitarra Popular.</p>
+      <p>En 2002 el Trinity College le dio la Medalla de Oro al mejor ejecutante del año, el premio al mejor guitarrista del año y el Founders Prize. Ha tocado en festivales de Europa, Estados Unidos, Latinoamérica y Asia, y en 2024 presentó <i>Aires peruanos</i> con la Orquesta Sinfónica Nacional en el Gran Teatro Nacional. Su disco más reciente con su trío es <i>Barranquino</i>.</p>
+      <blockquote class="cita">
+        <p>«Un guitarrista que te puede guiar delicadamente en un nuevo viaje cada vez».</p>
+        <footer>Sebastian Scotney, London Jazz News</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="para-quien">
+  <div class="wrap dos">
+    <div>
+      <h2>¿Es para ti?</h2>
+      <p class="texto">Es para guitarristas que quieren profundizar en armonía y tocar con más recursos. Te va a servir si ya tocas acordes pero no sabes bien por qué suenan como suenan, o si quieres leer un cifrado y armar tu propia versión de un tema.</p>
     </div>
     <div>
-      <p class="eyebrow">Tu profesor</p>
-      <h2 class="titulo">Andrés Prado</h2>
-      <p>Músico, compositor, guitarrista y educador peruano, referente de la guitarra y el jazz. Su camino lo ha llevado a explorar el jazz, la música popular latinoamericana y la música clásica, pasando por el Conservatorio Nacional de Música en Lima, la Escuela de Música Popular de Avellaneda en Buenos Aires y el Trinity College of Music de Londres, donde hizo estudios de posgrado.</p>
-      <p>Creó y dirigió el área de Guitarra Popular de la Escuela de Música de la PUCP, de la que también es cofundador. Su disco más reciente con su trío es <i>Barranquino</i>.</p>
-      <ul class="hitos">
-        <li><b>Docente en Londres y EE. UU.</b>Trinity College of Music, Brunel University, Blackheath Conservatoire y McNally Smith College of Music.</li>
-        <li><b>Premiado en Londres</b>Medalla de Oro al mejor ejecutante del año, premio al mejor guitarrista del año y Founders Prize del Trinity College of Music.</li>
-        <li><b>Escenarios del mundo</b>Festivales y giras en Europa, Estados Unidos, Latinoamérica y Asia, como el Cheltenham International Jazz Festival.</li>
-        <li><b>Con la Sinfónica Nacional</b>“Aires peruanos”, con la Orquesta Sinfónica Nacional del Perú en el Gran Teatro Nacional (2024).</li>
+      <h3>Para cada clase necesitas</h3>
+      <ul class="lista">
+        <li>Tu guitarra, eléctrica o acústica, en buen estado.</li>
+        <li>Un micrófono que se escuche bien. Sirve el de la computadora, el del celular o una interfaz de audio.</li>
+        <li>Zoom instalado.</li>
+        <li>Internet estable.</li>
       </ul>
     </div>
   </div>
+</section>
+
+<section class="s" id="precio">
   <div class="wrap">
-    <div class="citas">
-      <blockquote>
-        <p>“Andrés Prado es uno de los jóvenes músicos más interesantes que he conocido.”</p>
-        <cite><b>Graham Collier</b>Fundador de la Facultad de Jazz de la Royal Academy of Music, Londres</cite>
-      </blockquote>
-      <blockquote>
-        <p>“Prado es igualmente un gran solista como un creador prolífico de composiciones originales cautivadoras.”</p>
-        <cite><b>Tom Surowicz</b>Star Tribune, Estados Unidos</cite>
-      </blockquote>
-      <blockquote>
-        <p>“Un guitarrista que te puede guiar delicadamente en un nuevo viaje cada vez.”</p>
-        <cite><b>Sebastian Scotney</b>London Jazz News, Reino Unido</cite>
-      </blockquote>
+    <h2>Precio</h2>
+    <div class="tarifas">
+      <div class="tarifa"><span class="d">Desde Perú<small>Pagas por Yape o Plin</small></span><strong>S/ 320</strong></div>
+      <div class="tarifa"><span class="d">Desde el extranjero<small>Coordinamos el pago por WhatsApp</small></span><strong>USD 95</strong></div>
     </div>
+    <p class="texto" id="cuenta">Es el precio de preventa y vale hasta el 23 de diciembre. Hay 15 cupos.</p>
+    <div class="acciones"><a class="btn btn-claro" href="#inscripcion">Inscribirme</a></div>
   </div>
 </section>
 
-<section class="precios" id="precios">
-  <div class="wrap">
-    <p class="eyebrow">Inversión</p>
-    <h2 class="titulo">Precio de preventa</h2>
-    <p class="cuenta" id="cuenta">Válido hasta el 23 de diciembre</p>
-    <div class="planes">
-      <div class="plan">
-        <p class="lugar">Desde Perú</p>
-        <p class="monto">S/ 320</p>
-        <p class="pre">Pago por Yape o Plin</p>
-        <ul>
-          <li>4 sesiones en vivo de 2 horas</li>
-          <li>Grupo de máximo 15 personas</li>
-          <li>Inicio: martes 12 de enero</li>
-        </ul>
-        <a class="btn btn-lleno" href="#como">Inscribirme</a>
-      </div>
-      <div class="plan">
-        <p class="lugar">Desde el extranjero</p>
-        <p class="monto">USD 95</p>
-        <p class="pre">Coordinamos el pago por WhatsApp</p>
-        <ul>
-          <li>4 sesiones en vivo de 2 horas</li>
-          <li>Grupo de máximo 15 personas</li>
-          <li>De 7:30 p. m. a 9:30 p. m., hora de Perú</li>
-        </ul>
-        <a class="btn btn-lleno wa" href="https://wa.me/51983545543" target="_blank" rel="noopener">Coordinar pago</a>
-      </div>
-    </div>
-    <p class="cupos">SOLO 15 CUPOS</p>
-  </div>
-</section>
-
-<section class="bloque" id="como">
-  <div class="wrap">
-    <p class="eyebrow">Inscripción</p>
-    <h2 class="titulo">Cómo inscribirte en 3 pasos</h2>
-    <p class="bajada">Los cupos son limitados.</p>
-    <ol class="pasos">
-      <li>
-        <h3>Realiza tu pago</h3>
-        <div class="pago">
-          <strong>Desde Perú · S/ 320</strong><br>
-          Yape o Plin al<br>
-          <span class="num">983 545 543</span><br>
-          a nombre de <strong>Gabriel Ramos</strong><br>
-          <button class="copiar" type="button" data-copiar="983545543">Copiar número</button>
-        </div>
-        <div class="pago">
-          <strong>Desde el extranjero · USD 95</strong><br>
-          Escríbenos por <a class="wa" href="https://wa.me/51983545543" target="_blank" rel="noopener">WhatsApp al +51 983 545 543</a> y coordinamos contigo el pago.
-        </div>
-      </li>
-      <li>
-        <h3>Completa el formulario</h3>
-        <p>Llena tus datos y sube la captura de tu pago en el <a href="#inscripcion">formulario de inscripción</a>.</p>
-      </li>
-      <li>
-        <h3>Recibe tu confirmación</h3>
-        <p>Revisamos tu pago y confirmamos tu inscripción por WhatsApp o correo.</p>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<section class="bloque blanco" id="inscripcion">
-  <div class="wrap">
-    <p class="eyebrow">Paso 2</p>
-    <h2 class="titulo">Formulario de inscripción</h2>
-    <p class="bajada">Ten a la mano la captura de tu Yape, Plin o transferencia.</p>
-    <div class="form-caja">
-      <iframe src="https://airtable.com/embed/app5L1rcg7cqOzpgx/pagOgIosvGnUPUJSW/form" title="Formulario de inscripción al taller Armonía para guitarristas" loading="lazy"></iframe>
-    </div>
-    <p class="form-alt">¿No ves el formulario? <a href="https://airtable.com/app5L1rcg7cqOzpgx/pagOgIosvGnUPUJSW/form" target="_blank" rel="noopener">Ábrelo en una pestaña nueva</a>.</p>
-  </div>
-</section>
-
-<section class="bloque" id="preguntas">
-  <div class="wrap">
-    <p class="eyebrow">Preguntas frecuentes</p>
-    <h2 class="titulo">Antes de inscribirte</h2>
-    <div class="faq">
-      <details>
-        <summary>¿Para quién es el Nivel 1?</summary>
-        <p>Para guitarristas que buscan profundizar en armonía para enriquecer su interpretación musical. Si no sabes si es para ti, escríbenos por WhatsApp y te orientamos.</p>
-      </details>
-      <details>
-        <summary>¿Me sirve si toco guitarra eléctrica o acústica?</summary>
-        <p>Sí. Puedes llevar el taller con una guitarra eléctrica o acústica, siempre que esté en buenas condiciones.</p>
-      </details>
-      <details>
-        <summary>¿Cuándo y a qué hora son las clases?</summary>
-        <p>Son 4 sesiones en vivo los martes, desde el 12 de enero, de 7:30 p. m. a 9:30 p. m., hora de Perú. Si vives en otro país, revisa la diferencia horaria con Lima.</p>
-      </details>
-      <details>
-        <summary>¿Qué necesito para conectarme?</summary>
-        <p>Zoom instalado, una conexión estable a internet y un buen micrófono: el de tu computadora, tu celular o una interfaz de audio.</p>
-      </details>
-      <details>
-        <summary>¿Cómo pago desde fuera del Perú?</summary>
-        <p>El precio desde el extranjero es USD 95. Escríbenos por WhatsApp al +51 983 545 543 y coordinamos contigo el medio de pago.</p>
-      </details>
-      <details>
-        <summary>¿Hasta cuándo puedo inscribirme con precio de preventa?</summary>
-        <p>Hasta el 23 de diciembre, o hasta completar los 15 cupos.</p>
-      </details>
-    </div>
-  </div>
-</section>
-
-<section class="cierre" aria-label="Informes e inscripciones">
-  <div class="wrap">
-    <img src="assets/afiche-taller-armonia.jpg" alt="Afiche del Taller virtual Armonía para guitarristas con Andrés Prado" loading="lazy">
+<section class="s" id="inscripcion">
+  <div class="wrap inscripcion">
     <div>
-      <p class="eyebrow">Informes e inscripciones</p>
-      <h2 class="titulo">Aprende armonía con Andrés Prado este verano</h2>
-      <p>Solo 15 cupos, con precio de preventa hasta el 23 de diciembre.</p>
-      <a class="tel wa" href="https://wa.me/51983545543" target="_blank" rel="noopener">
-        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M14 6l6 9-4 4c2 5 6 9 11 11l4-4 9 6-3 7c-17 0-31-14-31-31l8-2Z" fill="currentColor" stroke="none"/><path d="M30 8a12 12 0 0 1 10 10M30 2a18 18 0 0 1 16 16"/></svg>
-        983 545 543
-      </a>
-      <div class="acciones">
-        <a class="btn btn-crema" href="#inscripcion">Reserva tu cupo</a>
-        <a class="btn btn-blanco-borde wa" href="https://wa.me/51983545543" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+      <h2>Cómo inscribirte</h2>
+      <ol class="pasos">
+        <li>
+          <h3>Haz el pago</h3>
+          <div class="pago">
+            Desde Perú, S/ 320 por Yape o Plin al
+            <span class="num">983 545 543</span>
+            a nombre de Gabriel Ramos.<br>
+            <button class="copiar" type="button" data-copiar="983545543">Copiar número</button>
+          </div>
+          <div class="pago">Desde el extranjero, USD 95. <a class="wa" href="https://wa.me/51983545543" target="_blank" rel="noopener">Escríbenos por WhatsApp</a> y te decimos cómo pagar.</div>
+        </li>
+        <li>
+          <h3>Llena el formulario</h3>
+          <p>Con tus datos y la captura de tu pago.</p>
+        </li>
+        <li>
+          <h3>Espera la confirmación</h3>
+          <p>Revisamos el pago y te confirmamos la inscripción por WhatsApp o por correo.</p>
+        </li>
+      </ol>
+    </div>
+    <div>
+      <div class="form">
+        <iframe src="https://airtable.com/embed/app5L1rcg7cqOzpgx/pagOgIosvGnUPUJSW/form" title="Formulario de inscripción al taller Armonía para guitarristas" loading="lazy"></iframe>
       </div>
+      <p class="nota">Si el formulario no carga, <a href="https://airtable.com/app5L1rcg7cqOzpgx/pagOgIosvGnUPUJSW/form" target="_blank" rel="noopener">ábrelo aquí</a>.</p>
     </div>
   </div>
 </section>
 
-<footer>
+<section class="s" id="preguntas">
   <div class="wrap">
-    <span class="marca"><img src="assets/logo-rueda-crema.png" alt=""><span>Rueda Cultural<br>Formación y desarrollo artístico</span></span>
-    <span>Foto: ©jcmc_photo</span>
+    <h2>Preguntas</h2>
+    <details>
+      <summary>Vivo fuera del Perú. ¿A qué hora son las clases?</summary>
+      <p>Los martes de 7:30 a 9:30 p. m., hora de Lima. Revisa la diferencia con tu ciudad antes de inscribirte.</p>
+    </details>
+    <details>
+      <summary>¿Puedo llevarlo con guitarra acústica?</summary>
+      <p>Sí. Sirve una guitarra eléctrica o acústica, siempre que esté en buen estado.</p>
+    </details>
+    <details>
+      <summary>¿Qué pasa después del 23 de diciembre?</summary>
+      <p>Ahí termina la preventa. Si quieres inscribirte después, escríbenos por WhatsApp y te damos la tarifa.</p>
+    </details>
+    <details>
+      <summary>No sé si mi nivel es suficiente.</summary>
+      <p>Escríbenos por WhatsApp al 983 545 543, cuéntanos qué tocas y te decimos si este nivel te conviene.</p>
+    </details>
+  </div>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="wrap">
+    <p>Informes e inscripciones por WhatsApp</p>
+    <a class="tel wa" href="https://wa.me/51983545543" target="_blank" rel="noopener">983 545 543</a>
+    <div>
+      <a class="marca" href="#" aria-label="Rueda Cultural"><img src="assets/logo-rueda-crema.png" alt="" width="56" height="56"><span>Rueda Cultural<br>Formación y desarrollo artístico</span></a>
+    </div>
+    <small>Foto: ©jcmc_photo</small>
   </div>
 </footer>
 
 <div class="barra" id="barra">
-  <div class="p"><b>S/ 320 · USD 95</b>Preventa hasta el 23 de diciembre</div>
-  <a class="btn btn-lleno" href="#como">Reservar cupo</a>
+  <p id="barra-texto"><b>S/ 320 o USD 95</b>Preventa hasta el 23 de diciembre</p>
+  <a class="btn" href="#inscripcion">Inscribirme</a>
 </div>
 
 <script>
-  var msg = encodeURIComponent("Hola, quiero informes sobre el Taller virtual Armonía para guitarristas con Andrés Prado.");
-  document.querySelectorAll('a.wa').forEach(function(a){ a.href = "https://wa.me/51983545543?text=" + msg; });
+  var msg = encodeURIComponent("Hola, quiero información sobre el taller de Armonía para guitarristas con Andrés Prado.");
+  var was = document.querySelectorAll("a.wa");
+  for (var i = 0; i < was.length; i++) { was[i].href = "https://wa.me/51983545543?text=" + msg; }
 
-  document.querySelectorAll('[data-copiar]').forEach(function(b){
-    b.addEventListener('click', function(){
-      var t = b.getAttribute('data-copiar');
-      var ok = function(){ b.textContent = "¡Copiado!"; setTimeout(function(){ b.textContent = "Copiar número"; }, 1800); };
-      if (navigator.clipboard) { navigator.clipboard.writeText(t).then(ok, function(){}); }
-      else { var i=document.createElement('input'); i.value=t; document.body.appendChild(i); i.select(); try{document.execCommand('copy'); ok();}catch(e){} i.remove(); }
+  var bs = document.querySelectorAll("[data-copiar]");
+  for (var j = 0; j < bs.length; j++) {
+    bs[j].addEventListener("click", function (e) {
+      var b = e.currentTarget, t = b.getAttribute("data-copiar");
+      var listo = function () { b.textContent = "Número copiado"; setTimeout(function () { b.textContent = "Copiar número"; }, 2000); };
+      if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(t).then(listo, function () {}); }
+      else { var x = document.createElement("textarea"); x.value = t; document.body.appendChild(x); x.select(); try { document.execCommand("copy"); listo(); } catch (err) {} document.body.removeChild(x); }
     });
-  });
+  }
 
-  // Cuenta regresiva: la preventa termina al cierre del 23 de diciembre (hora de Lima)
-  (function(){
+  // La preventa termina al cierre del 23 de diciembre, hora de Lima.
+  (function () {
     var fin = new Date("2026-12-24T00:00:00-05:00").getTime();
     var dias = Math.ceil((fin - Date.now()) / 86400000);
-    var c = document.getElementById('cuenta'), a = document.getElementById('aviso');
-    if (dias > 1) { c.innerHTML = "Válido hasta el 23 de diciembre · <b>quedan " + dias + " días</b>"; }
-    else if (dias === 1) {
-      c.innerHTML = "<b>Último día de preventa</b> · hasta el 23 de diciembre";
-      a.innerHTML = "<b>Hoy es el último día de preventa</b> · Solo 15 cupos · <a href='#inscripcion'>Inscríbete</a>";
-    } else {
-      c.textContent = "La preventa terminó el 23 de diciembre. Escríbenos por WhatsApp para conocer la tarifa vigente.";
-      a.innerHTML = "Inicio: martes 12 de enero · Solo 15 cupos · <a href='#inscripcion'>Inscríbete</a>";
-      document.querySelector('.barra .p').innerHTML = "<b>Inicio 12 de enero</b>Solo 15 cupos";
-      document.querySelector('.nota-cta').textContent = "Inicio: martes 12 de enero · Solo 15 cupos";
+    var c = document.getElementById("cuenta");
+    if (dias > 1) { c.textContent = "Es el precio de preventa y vale hasta el 23 de diciembre. Quedan " + dias + " días y hay 15 cupos."; }
+    else if (dias === 1) { c.textContent = "Es el precio de preventa y hoy es el último día. Hay 15 cupos."; }
+    else {
+      c.textContent = "La preventa terminó el 23 de diciembre. Escríbenos por WhatsApp y te damos la tarifa.";
+      document.getElementById("barra-texto").innerHTML = "<b>Empieza el 12 de enero</b>15 cupos";
     }
   })();
 
-  var f = document.getElementById('inscripcion'), barra = document.getElementById('barra');
-  if ('IntersectionObserver' in window) new IntersectionObserver(function(e){ barra.classList.toggle('oculta', e[0].isIntersecting); }).observe(f);
+  // La barra fija se esconde cuando el formulario está a la vista.
+  if ("IntersectionObserver" in window) {
+    var barra = document.getElementById("barra");
+    new IntersectionObserver(function (e) {
+      if (e[0].isIntersecting) { barra.classList.add("fuera"); } else { barra.classList.remove("fuera"); }
+    }).observe(document.getElementById("inscripcion"));
+  }
 </script>
 </body>
 </html>
