@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taller virtual Armonía para guitarristas con Andrés Prado · Rueda Cultural</title>
+<meta name="description" content="Taller virtual Armonía para guitarristas con Andrés Prado. Nivel 1. Inicio martes 12 de enero, 7:30 p. m. a 9:30 p. m. (hora Perú). 4 sesiones en vivo vía Zoom. Preventa hasta el 23 de diciembre. Solo 15 cupos.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Taller virtual · Armonía para guitarristas con Andrés Prado">
+<meta property="og:description" content="Comprende tu guitarra. Construye tus propios acordes. Nivel 1 · Inicio 12 de enero · 4 sesiones en vivo vía Zoom · Solo 15 cupos.">
+<meta property="og:image" content="https://ruedacultural.github.io/taller-armonia/assets/og.jpg">
+<meta property="og:url" content="https://ruedacultural.github.io/taller-armonia/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#AB522C">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;600;700;800&family=Manrope:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --terracota:#AB522C; --terracota-osc:#8E4122; --vino:#661315; --vino-osc:#1D0809;
+    --crema:#F4EFE7; --crema-2:#EBE2D4; --tinta:#141110; --gris:#5E5650;
+    --display:"League Spartan","Montserrat",system-ui,sans-serif;
+    --texto:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --ancho:1160px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--crema);color:var(--tinta);font-family:var(--texto);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{max-width:var(--ancho);margin:0 auto;padding:0 24px}
+
+  /* Encabezado */
+  .top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0}
+  .marca{display:flex;align-items:center;gap:14px;text-decoration:none}
+  .marca img{width:64px;height:64px}
+  .marca span{border-left:2px solid var(--terracota);padding-left:14px;color:var(--terracota);font-weight:800;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;line-height:1.5}
+  .temporada{font-family:var(--display);font-weight:500;letter-spacing:.32em;font-size:15px;text-transform:uppercase;padding-bottom:10px;border-bottom:2px solid var(--terracota)}
+
+  /* Portada */
+  .hero{position:relative;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:20px;align-items:center;padding-top:20px;padding-bottom:60px}
+  .kicker{font-family:var(--display);font-weight:500;letter-spacing:.3em;text-transform:uppercase;font-size:clamp(15px,2.2vw,22px);margin:0 0 4px}
+  h1{margin:0;font-family:var(--display);line-height:.88;letter-spacing:-.01em}
+  h1 .armonia{display:block;color:var(--terracota);font-weight:800;font-size:clamp(66px,11vw,138px)}
+  h1 .para{display:block;font-weight:700;font-size:clamp(40px,6.4vw,82px);text-transform:uppercase;margin-top:.12em}
+  .con{font-size:clamp(24px,3.2vw,38px);font-style:italic;font-weight:500;margin:.35em 0 0}
+  .con b{font-weight:800}
+  .linea{width:96px;height:3px;background:var(--terracota);margin:26px 0 20px}
+  .lema{font-size:clamp(19px,2.2vw,24px);line-height:1.35;margin:0 0 24px;max-width:22ch}
+  .nivel{display:inline-block;background:var(--terracota);color:#fff;font-family:var(--display);font-weight:800;font-size:28px;letter-spacing:.06em;padding:10px 30px 6px;margin-bottom:28px}
+  .acciones{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--texto);font-weight:800;font-size:16px;text-decoration:none;border-radius:999px;padding:15px 26px;border:2px solid var(--terracota);transition:transform .15s ease,background .15s ease,color .15s ease;cursor:pointer}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-lleno{background:var(--terracota);color:#fff}
+  .btn-lleno:hover{background:var(--terracota-osc);border-color:var(--terracota-osc)}
+  .btn-borde{background:transparent;color:var(--terracota)}
+  .btn-borde:hover{background:var(--terracota);color:#fff}
+  .btn svg{width:20px;height:20px;flex:none}
+
+  .foto{position:relative;align-self:stretch;min-height:520px}
+  .foto::before{content:"";position:absolute;inset:-8% -40% -10% 4%;background:var(--terracota);border-radius:62% 0 0 38% / 58% 0 0 42%}
+  .foto .arco{position:absolute;inset:-14% -46% -16% -2%;border:2px solid var(--terracota);border-radius:62% 0 0 38% / 58% 0 0 42%;pointer-events:none}
+  .foto figure{position:absolute;margin:0;inset:6% -6% 8% 12%;border-radius:56% 0 0 0 / 46% 0 0 0;overflow:hidden;box-shadow:0 30px 60px -30px rgba(29,8,9,.6)}
+  .foto figure img{width:100%;height:100%;object-fit:cover;object-position:44% 30%}
+  .credito{position:absolute;right:12px;bottom:10px;font-size:12px;color:rgba(255,255,255,.85);letter-spacing:.04em;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+
+  /* Datos */
+  .datos{background:var(--crema-2)}
+  .datos .wrap{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;padding-top:44px;padding-bottom:44px}
+  .inicio{background:var(--terracota);color:#fff;text-align:center;font-family:var(--display);padding:18px 26px 12px;min-width:170px}
+  .inicio small{display:block;font-weight:700;font-size:24px;letter-spacing:.04em}
+  .inicio strong{display:block;font-weight:800;font-size:96px;line-height:.85;margin-top:6px}
+  .inicio span{display:block;font-weight:800;font-size:44px;line-height:1;letter-spacing:-.01em}
+  .lista{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:0;padding:0;list-style:none}
+  .lista li{display:flex;gap:14px;align-items:flex-start;font-size:19px;line-height:1.35}
+  .lista svg{width:42px;height:42px;flex:none;color:var(--terracota)}
+  .lista b{display:block;font-family:var(--display);font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--terracota);margin-bottom:2px}
+
+  /* Franja de precios */
+  .precios{background:var(--terracota);color:#fff;position:relative}
+  .precios::before{content:"";position:absolute;left:0;right:0;top:-38px;height:40px;background:var(--terracota);clip-path:path("M0 40 C 220 0, 520 0, 760 22 S 1300 40, 2000 6 L 2000 40 Z");}
+  .precios .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;padding-top:34px;padding-bottom:38px}
+  .precios .col{padding:4px 26px;border-left:2px solid rgba(255,255,255,.85)}
+  .precios .col:first-child{border-left:0;padding-left:0}
+  .precios .et{font-size:17px;font-weight:500;margin:0}
+  .precios .monto{font-family:var(--texto);font-weight:800;font-size:clamp(30px,3.6vw,44px);line-height:1.05;margin:2px 0 0}
+  .preventa{font-family:var(--display);font-weight:800;font-size:30px;letter-spacing:.04em;line-height:1;margin:6px 0 4px}
+  .preventa-sub{font-family:var(--display);font-weight:700;font-size:16px;letter-spacing:.06em;text-transform:uppercase;margin:0}
+
+  /* Secciones */
+  section.bloque{padding:80px 0}
+  .titulo{font-family:var(--display);font-weight:800;color:var(--terracota);font-size:clamp(34px,4.6vw,52px);line-height:1;margin:0 0 10px}
+  .bajada{color:var(--gris);margin:0 0 36px;max-width:60ch}
+  .pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:paso;margin:0;padding:0;list-style:none}
+  .pasos li{background:#fff;border:1px solid var(--crema-2);padding:28px 26px 26px;position:relative}
+  .pasos li::before{counter-increment:paso;content:counter(paso);font-family:var(--display);font-weight:800;color:#fff;background:var(--terracota);width:46px;height:46px;display:grid;place-items:center;font-size:26px;padding-top:4px;margin-bottom:16px}
+  .pasos h3{font-family:var(--display);font-weight:700;font-size:23px;margin:0 0 8px;line-height:1.15}
+  .pasos p{margin:0 0 10px}
+  .pago{background:var(--crema);border-left:4px solid var(--terracota);padding:12px 14px;margin:12px 0 0;font-size:16px}
+  .pago .num{font-family:var(--texto);font-weight:800;font-size:24px;color:var(--terracota);letter-spacing:.02em}
+  .copiar{margin-top:8px;font:inherit;font-weight:700;font-size:14px;background:none;border:1.5px solid var(--terracota);color:var(--terracota);border-radius:999px;padding:6px 14px;cursor:pointer}
+  .copiar:hover{background:var(--terracota);color:#fff}
+
+  /* Formulario */
+  #inscripcion{background:#fff}
+  .form-caja{border:2px solid var(--terracota);background:var(--crema);padding:6px}
+  .form-caja iframe{display:block;width:100%;height:1650px;border:0;background:transparent}
+  .form-alt{margin:16px 0 0;font-size:15px;color:var(--gris)}
+  .form-alt a{color:var(--terracota);font-weight:700}
+
+  /* Informes */
+  .informes{background:var(--vino-osc);color:var(--crema)}
+  .informes .wrap{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;padding-top:60px;padding-bottom:60px}
+  .informes .titulo{color:var(--crema)}
+  .tel{display:flex;align-items:center;gap:16px;font-family:var(--texto);font-weight:800;font-size:clamp(34px,4.4vw,50px);color:#fff;text-decoration:none;letter-spacing:.01em}
+  .tel svg{width:54px;height:54px;color:var(--terracota)}
+  .informes .btn-lleno{margin-top:18px}
+  .afiche{display:grid;grid-template-columns:320px 1fr;gap:40px;align-items:center}
+  .afiche img{box-shadow:0 20px 50px -24px rgba(29,8,9,.5)}
+
+  footer{background:var(--vino-osc);color:rgba(244,239,231,.7);font-size:14px;border-top:1px solid rgba(244,239,231,.12)}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center;padding-top:26px;padding-bottom:30px}
+  footer .marca img{width:44px;height:44px}
+  footer .marca span{color:var(--crema);border-color:var(--crema);font-size:10.5px}
+
+  .flotante{position:fixed;right:16px;bottom:16px;z-index:20;display:none;box-shadow:0 10px 30px -10px rgba(29,8,9,.55)}
+
+  /* Celular */
+  @media (max-width: 900px){
+    .hero .wrap{grid-template-columns:1fr;padding-bottom:40px}
+    .foto{order:-1;min-height:0;aspect-ratio:4/3.1;margin:0 -24px 8px 0}
+    .foto::before{inset:-6% -30% -6% 8%}
+    .foto .arco{inset:-12% -34% -12% 2%}
+    .foto figure{inset:4% 0 6% 14%}
+    .datos .wrap{grid-template-columns:1fr;gap:26px}
+    .inicio{display:flex;align-items:baseline;justify-content:center;gap:14px;min-width:0;padding:14px 20px 10px}
+    .inicio strong{font-size:64px;margin:0}
+    .inicio small{font-size:20px}
+    .inicio span{font-size:36px}
+    .lista{grid-template-columns:1fr;gap:16px}
+    .precios .wrap{grid-template-columns:1fr 1fr;row-gap:22px}
+    .precios .col{padding:2px 16px}
+    .precios .col:first-child{grid-column:1 / -1;padding-left:0}
+    .precios .col:nth-child(2){border-left:0;padding-left:0}
+    .precios .col:nth-child(4){grid-column:1 / -1;border-left:0;padding-left:0;border-top:2px solid rgba(255,255,255,.85);padding-top:14px}
+    .pasos{grid-template-columns:1fr}
+    .informes .wrap{grid-template-columns:1fr}
+    .afiche{grid-template-columns:1fr}
+    .afiche img{max-width:360px}
+    .form-caja iframe{height:1900px}
+    .flotante{display:inline-flex}
+    section.bloque{padding:56px 0}
+  }
+  @media (max-width: 520px){
+    body{font-size:16px}
+    .wrap{padding:0 18px}
+    .marca img{width:52px;height:52px}
+    .marca span{font-size:10px;padding-left:10px}
+    .temporada{font-size:12px;letter-spacing:.24em;padding-bottom:6px}
+    .foto{margin-right:-18px}
+    .nivel{font-size:22px;padding:8px 22px 4px}
+    .acciones .btn{flex:1 1 100%}
+  }
+</style>
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="marca" href="#" aria-label="Rueda Cultural">
+    <img src="assets/logo-rueda-terracota.png" alt="Logo de Rueda Cultural">
+    <span>Formación y<br>desarrollo artístico</span>
+  </a>
+  <div class="temporada">Verano 2027</div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Taller virtual</p>
+      <h1><span class="armonia">ARMONÍA</span><span class="para">para<br>guitarristas</span></h1>
+      <p class="con">Con <b>Andrés Prado</b></p>
+      <div class="linea"></div>
+      <p class="lema">Comprende tu guitarra. Construye tus propios acordes.</p>
+      <div class="nivel">NIVEL 1</div>
+      <div class="acciones">
+        <a class="btn btn-lleno" href="#inscripcion">Inscríbete aquí</a>
+        <a class="btn btn-borde wa" href="https://wa.me/51983545543" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.4-.3Z"/></svg>
+          Informes por WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="foto" aria-hidden="false">
+      <div class="arco"></div>
+      <figure>
+        <img src="assets/andres-prado.jpg" srcset="assets/andres-prado-760.jpg 760w, assets/andres-prado.jpg 1400w" sizes="(max-width: 900px) 90vw, 50vw" alt="Andrés Prado tocando la guitarra en concierto">
+        <figcaption class="credito">Foto: ©jcmc_photo</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="datos" aria-label="Fecha y horario">
+  <div class="wrap">
+    <div class="inicio"><small>INICIO</small><strong>12</strong><span>ENE</span></div>
+    <ul class="lista">
+      <li>
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="5" y="9" width="38" height="33" rx="4"/><path d="M5 18h38M15 5v8M33 5v8"/><g fill="currentColor" stroke="none"><rect x="11" y="23" width="5" height="4"/><rect x="19" y="23" width="5" height="4"/><rect x="27" y="23" width="5" height="4"/><rect x="35" y="23" width="3" height="4"/><rect x="11" y="31" width="5" height="4"/><rect x="19" y="31" width="5" height="4"/><rect x="27" y="31" width="5" height="4"/></g></svg>
+        <div><b>Día</b>Martes<br>desde el 12 de enero</div>
+      </li>
+      <li>
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="24" cy="24" r="19"/><path d="M24 12v12l8 6"/></svg>
+        <div><b>Horario</b>7:30 p. m. a 9:30 p. m.<br>(hora Perú)</div>
+      </li>
+      <li>
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="5" y="8" width="38" height="26" rx="2"/><path d="M24 34v6M15 41h18"/></svg>
+        <div><b>Modalidad</b>4 sesiones en vivo<br>vía Zoom</div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="precios" aria-label="Inversión">
+  <div class="wrap">
+    <div class="col">
+      <p class="preventa">PREVENTA</p>
+      <p class="preventa-sub">Hasta el 23 de diciembre</p>
+    </div>
+    <div class="col"><p class="et">Perú:</p><p class="monto">S/ 320</p></div>
+    <div class="col"><p class="et">Extranjero:</p><p class="monto">USD 95</p></div>
+    <div class="col"><p class="et">SOLO</p><p class="monto">15 CUPOS</p></div>
+  </div>
+</section>
+
+<section class="bloque" id="como">
+  <div class="wrap">
+    <h2 class="titulo">Cómo inscribirte</h2>
+    <p class="bajada">Son tres pasos. Los cupos son solo 15.</p>
+    <ol class="pasos">
+      <li>
+        <h3>Realiza tu pago</h3>
+        <div class="pago">
+          <strong>Desde Perú · S/ 320</strong><br>
+          Yape o Plin al<br>
+          <span class="num" id="numero">983 545 543</span><br>
+          a nombre de <strong>Gabriel Ramos</strong><br>
+          <button class="copiar" type="button" data-copiar="983545543">Copiar número</button>
+        </div>
+        <div class="pago">
+          <strong>Desde el extranjero · USD 95</strong><br>
+          Escríbenos por <a href="https://wa.me/51983545543" target="_blank" rel="noopener">WhatsApp al +51 983 545 543</a> y coordinamos contigo el pago.
+        </div>
+      </li>
+      <li>
+        <h3>Completa el formulario</h3>
+        <p>Llena tus datos y sube la captura de tu pago en el <a href="#inscripcion">formulario de inscripción</a>.</p>
+      </li>
+      <li>
+        <h3>Recibe tu confirmación</h3>
+        <p>Revisamos tu pago y confirmamos tu inscripción por WhatsApp o correo.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="bloque" id="inscripcion">
+  <div class="wrap">
+    <h2 class="titulo">Formulario de inscripción</h2>
+    <p class="bajada">Ten a la mano la captura de tu Yape, Plin o transferencia.</p>
+    <div class="form-caja">
+      <iframe src="https://airtable.com/embed/app5L1rcg7cqOzpgx/pagOgIosvGnUPUJSW/form" title="Formulario de inscripción al taller Armonía para guitarristas" loading="lazy"></iframe>
+    </div>
+    <p class="form-alt">¿No ves el formulario? <a href="https://airtable.com/app5L1rcg7cqOzpgx/pagOgIosvGnUPUJSW/form" target="_blank" rel="noopener">Ábrelo en una pestaña nueva</a>.</p>
+  </div>
+</section>
+
+<section class="informes" aria-label="Informes e inscripciones">
+  <div class="wrap">
+    <div class="afiche">
+      <img src="assets/afiche-taller-armonia.jpg" alt="Afiche del Taller virtual Armonía para guitarristas con Andrés Prado" loading="lazy">
+      <div>
+        <h2 class="titulo">Informes e inscripciones</h2>
+        <a class="tel" href="https://wa.me/51983545543" target="_blank" rel="noopener">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M14 6l6 9-4 4c2 5 6 9 11 11l4-4 9 6-3 7c-17 0-31-14-31-31l8-2Z" fill="currentColor" stroke="none"/><path d="M30 8a12 12 0 0 1 10 10M30 2a18 18 0 0 1 16 16"/></svg>
+          983 545 543
+        </a>
+        <a class="btn btn-lleno wa" href="https://wa.me/51983545543" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="marca"><img src="assets/logo-rueda-crema.png" alt=""><span>Rueda Cultural<br>Formación y desarrollo artístico</span></span>
+    <span>Foto: ©jcmc_photo</span>
+  </div>
+</footer>
+
+<a class="btn btn-lleno flotante" href="#inscripcion">Inscríbete</a>
+
+<script>
+  // Mensaje de WhatsApp prellenado
+  var msg = encodeURIComponent("Hola, quiero informes sobre el Taller virtual Armonía para guitarristas con Andrés Prado.");
+  document.querySelectorAll('a.wa, a.tel, .pago a[href^="https://wa.me"]').forEach(function(a){ a.href = "https://wa.me/51983545543?text=" + msg; });
+  // Copiar número de Yape/Plin
+  document.querySelectorAll('[data-copiar]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var t = b.getAttribute('data-copiar');
+      var ok = function(){ b.textContent = "¡Copiado!"; setTimeout(function(){ b.textContent = "Copiar número"; }, 1800); };
+      if (navigator.clipboard) { navigator.clipboard.writeText(t).then(ok, function(){}); }
+      else { var i=document.createElement('input'); i.value=t; document.body.appendChild(i); i.select(); try{document.execCommand('copy'); ok();}catch(e){} i.remove(); }
+    });
+  });
+  // Botón flotante: se oculta cuando el formulario está a la vista
+  var f = document.getElementById('inscripcion'), fl = document.querySelector('.flotante');
+  if ('IntersectionObserver' in window) new IntersectionObserver(function(e){ fl.style.visibility = e[0].isIntersecting ? 'hidden' : 'visible'; }).observe(f);
+</script>
+</body>
+</html>
