@@ -124,6 +124,8 @@
   .tarifa .d small{display:block;font-size:14px;opacity:.85}
   .tarifa strong{font-family:var(--display);font-weight:800;font-size:clamp(34px,9vw,48px);line-height:1;white-space:nowrap;margin-left:16px}
   #cuenta{font-weight:700}
+  .antes{font-family:var(--texto);font-weight:500;font-size:.5em;text-decoration:line-through;opacity:.75;margin-right:.4em;vertical-align:middle}
+  .compra .cifra .antes{font-size:17px;color:var(--gris)}
   .btn-claro{background:var(--crema);color:var(--terracota)}
   .btn-claro:hover{background:#fff}
 
@@ -215,7 +217,7 @@
       <p class="intro">Cuatro clases en vivo por Zoom, 8 horas en total, para entender cómo se forman los acordes, cómo se cifran y cómo usarlos al acompañar un tema. El grupo es de 15 personas.</p>
       <div class="compra">
         <a class="btn" href="#inscripcion">Inscribirme</a>
-        <p class="cifra" id="cifra-portada"><b>S/ 320 o USD 95</b><span>Precio de preventa hasta el 23 de diciembre</span></p>
+        <p class="cifra" id="cifra-portada"><b><s class="antes" aria-label="Precio regular">S/ 410</s>S/ 320 o USD 95</b><span>Precio de preventa hasta el 23 de diciembre</span></p>
         <a class="dudas wa" href="https://wa.me/51983545543" target="_blank" rel="noopener">¿Dudas? Escríbenos por WhatsApp</a>
       </div>
       <dl class="datos">
@@ -313,7 +315,7 @@
   <div class="wrap">
     <h2>Precio</h2>
     <div class="tarifas">
-      <div class="tarifa"><span class="d">Desde Perú<small>Depósito en cuenta Interbank, en soles</small></span><strong id="precio-pe">S/ 320</strong></div>
+      <div class="tarifa"><span class="d">Desde Perú<small>Depósito en cuenta Interbank, en soles</small></span><strong id="precio-pe"><s class="antes" aria-label="Precio regular">S/ 410</s>S/ 320</strong></div>
       <div class="tarifa"><span class="d">Desde el extranjero<small>Coordinamos el pago por WhatsApp</small></span><strong>USD 95</strong></div>
     </div>
     <p class="texto" id="cuenta">Es el precio de preventa y vale hasta el 23 de diciembre. Desde el 24, el precio en Perú es S/ 410. Hay 15 cupos.</p>
